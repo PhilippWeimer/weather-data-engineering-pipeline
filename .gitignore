@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Generated data
+data/raw/*.json
+data/processed/
+data/warehouse/
+
+# OS files
+.DS_Store
